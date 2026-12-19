@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #eff9f5;
+  color: #18332d;
+  font:
+    17px/1.55 "PingFang SC",
+    sans-serif;
+}
+main {
+  max-width: 740px;
+  margin: auto;
+  padding: 22px 20px 40px;
+}
+main:has(#guest:not([hidden])) {
+  max-width: 490px;
+}
+header,
+.between,
+.invite,
+.actions,
+header b,
+form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #d3e5dd;
+}
+header b {
+  font-size: 22px;
+}
+h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  margin: 26px 0 16px;
+}
+h2 {
+  font-size: 21px;
+  margin: 0;
+}
+.sub,
+small {
+  color: #526c64;
+  font-size: 15px;
+}
+.invite,
+.sheet,
+#answer,
+article {
+  padding: 18px;
+  background: white;
+  border: 1px solid #d9e9e1;
+  border-radius: 22px;
+  margin: 16px 0;
+}
+.invite {
+  justify-content: start;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.invite b {
+  font-size: 21px;
+}
+.invite p {
+  margin: 4px 0;
+}
+img {
+  width: 184px;
+  display: block;
+}
+.actions,
+form {
+  justify-content: start;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  border-radius: 14px;
+  min-height: 48px;
+  padding: 10px 15px;
+}
+button {
+  background: #dff1e9;
+  color: #0a594c;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+input {
+  border: 1px solid #bdd7cc;
+  width: 100%;
+  margin: 6px 0;
+  background: white;
+  min-width: 0;
+}
+form input {
+  flex: 1;
+}
+.wide {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 57px;
+}
+.primary {
+  background: #126556;
+  color: white;
+  font-size: 20px;
+}
+.plain {
+  background: transparent;
+}
+.stop,
+#error {
+  background: #ffebe4;
+  color: #a3321c;
+}
+#error {
+  padding: 15px;
+  border-radius: 14px;
+}
+.center {
+  text-align: center;
+  padding: 36px 12px;
+}
+#status {
+  font-size: 22px;
+}
+#meter {
+  height: 86px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+i {
+  display: block;
+  width: 5px;
+  height: 7px;
+  border-radius: 5px;
+  background: #15816c;
+  transition: height 0.1s;
+}
+#reply,
+.line {
+  font-size: 27px;
+  overflow-wrap: anywhere;
+  margin: 12px 0;
+}
+.line small {
+  display: block;
+}
+#captions {
+  max-height: 42vh;
+  overflow: auto;
+}
+.partial {
+  color: #126556;
+}
+article b {
+  overflow-wrap: anywhere;
+}
+article small {
+  display: block;
+}
+label {
+  display: block;
+  margin-top: 28px;
+}
+progress {
+  accent-color: #126556;
+  width: 100%;
+}
+@media (max-width: 550px) {
+  .invite {
+    justify-content: center;
+    gap: 4px;
+  }
+  .invite > div {
+    text-align: center;
+  }
+  .actions {
+    justify-content: center;
+  }
+}

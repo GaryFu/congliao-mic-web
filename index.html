@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <link rel="icon" href="data:,"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; worker-src 'self' blob:; connect-src 'none'; img-src data:; style-src 'self' 'unsafe-inline'; base-uri 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  />
+  <title>聪聊 · 无线麦克风</title
+  ><link rel="stylesheet" href="./style.css" />
+  <main>
+    <header>
+      <b
+        ><svg width="34" height="34" viewBox="0 0 34 34">
+          <rect width="34" height="34" rx="11" fill="#126556" />
+          <path
+            d="M7 15v4m5-9v14m5-18v22m5-16v10m5-7v4"
+            stroke="white"
+            stroke-width="2.6"
+            stroke-linecap="round"
+          /></svg
+        >聪聊</b
+      ><small id="role">无线麦克风</small>
+    </header>
+    <p id="error" role="alert" hidden></p>
+    <section id="guest">
+      <h1>无线麦克风</h1>
+      <div id="intro">
+        <p>请连接同一 Wi-Fi，生成回报码给对方扫描。你的麦克风将保持关闭。</p><button class="wide primary" id="join">生成回报码</button>
+      </div>
+      <div id="session" hidden>
+        <img id="returnCode" hidden style="width:100%;max-width:340px;image-rendering:pixelated" alt="回报码"><div class="sheet center">
+          <b id="status" role="status">正在连接…</b>
+          <div id="meter"></div>
+          <small id="detail">麦克风已关闭</small>
+        </div>
+        <button class="wide primary" id="talk" hidden disabled>开启麦克风</button>
+        <button class="wide" id="demo" hidden disabled>发送示例语音</button>
+        <div id="answer" hidden>
+          <small>对方的回复</small>
+          <p id="reply"></p>
+        </div>
+        <button class="wide plain" id="leave">退出交流</button>
+      </div>
+      <p class="sub">
+        只有点「开启麦克风」并授权后才会采集声音。音频传到对方的聪聊
+        App，在手机本地转写，不保存录音。切到后台会停止采集。
+      </p>
+    </section>
+  </main>
+  <script type="module" src="./guest.js"></script>
+</html>
